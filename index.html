@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book OCR</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📚 Book OCR</h1>
+
+<div class="box">
+
+<input type="file" id="file" accept="image/*" capture="environment">
+
+<input type="number" id="page" placeholder="номер страницы" value="1">
+
+<button id="scan">Сканировать</button>
+
+<p id="status">Готов</p>
+
+</div>
+
+<div class="box">
+
+<button id="show">Показать текст</button>
+<button id="reset">Сброс</button>
+
+<textarea id="out"></textarea>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
